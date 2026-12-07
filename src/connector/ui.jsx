@@ -32,7 +32,7 @@ if(window.top) {
 }	
 if (!isTopWindow) return;
 
-let zoteroIconURL = Zotero.getExtensionURL('images/zotero-z-16px-offline.png');
+let zoteroIconURL = Zotero.getExtensionURL('images/zotero-z-gray.svg');
 let citationsUnlinkedIconURL = Zotero.getExtensionURL('images/citations-unlinked.png');
 
 const TEXT_INPUT_SELECTORS = ['.docs-link-insertlinkbubble-text', '.docs-link-smartinsertlinkbubble-text',

@@ -55,7 +55,7 @@ function addMenuOption(menubar) {
 
 async function addToolbarButton(toolbar) {
 	if (isIntegrationEnabled && !document.getElementById('zoteroAddEditCitation')) {
-		var imageURL = Zotero.getExtensionURL('images/zotero-z-16px-offline.png');
+		var imageURL = Zotero.getExtensionURL('images/zotero-z-gray.svg');
 		var shortcut = 'Ctrl+Alt+C';
 		if (Zotero.isMac) {
 			shortcut = 'Ctrl+⌘C';
